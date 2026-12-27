@@ -1,0 +1,30 @@
+{
+  "name": "shiny-town",
+  "private": true,
+  "scripts": {
+    "voice": "python3 audio/voice.py",
+    "mix": "python3 audio/mix.py",
+    "stills": "node scripts/render.mjs stills",
+    "render": "node scripts/render.mjs video",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/montserrat": "^6.0.1",
+    "@react-three/fiber": "^9.8.2",
+    "@react-three/postprocessing": "^3.2.2",
+    "@remotion/bundler": "^4.0.551",
+    "@remotion/renderer": "^4.0.551",
+    "@remotion/three": "^4.0.551",
+    "postprocessing": "^6.39.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "^158.0.1",
+    "@types/react": "^19.3.4",
+    "@types/three": "^0.180.0",
+    "typescript": "^5.9.3"
+  }
+}
